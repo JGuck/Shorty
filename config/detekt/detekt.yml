@@ -1,0 +1,18 @@
+build:
+  maxIssues: 0
+
+config:
+  validation: true
+  warningsAsErrors: false
+
+processors:
+  active: true
+
+style:
+  MagicNumber:
+    active: false
+  WildcardImport:
+    active: false
+
+comments:
+  active: true
